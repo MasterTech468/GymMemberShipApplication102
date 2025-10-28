@@ -1,0 +1,128 @@
+===================================Member Details==================================
+Name:Smith
+Surname: Johnson
+ Idno: 1234567890
+Gender: Male
+ContractType: Month-to-month
+PersonalTrainerNeeded: Yes
+========================================end====================================================
+===================================Member Details==================================
+Name:Smith
+Surname: Johnson
+ Idno: 1234567890
+Gender: Male
+ContractType: Month-to-month
+PersonalTrainerNeeded: Yes
+========================================end====================================================
+===================================Member Details==================================
+Name:King
+Surname: Johnson
+ Idno: 1234567890
+Gender: Male
+ContractType: Month-to-month
+PersonalTrainerNeeded: Yes
+========================================end====================================================
+===================================Member Details==================================
+Name:Lihle
+Surname: Mhlauli
+ Idno: 1234567890
+Gender: Male
+ContractType: Six Months
+PersonalTrainerNeeded: Yes
+========================================end====================================================
+===================================Member Details==================================
+Name:Smangele
+Surname: Luke
+ Idno: 12345678900
+Gender: Female
+ContractType: Annual
+PersonalTrainerNeeded: Yes
+========================================end====================================================
+===================================Member Details==================================
+Name:Asandra
+Surname: Vilakazi
+ Idno: 123456777899
+Gender: Female
+ContractType: Six Months
+PersonalTrainerNeeded: Yes
+========================================end====================================================
+===================================Member Details==================================
+Name:Livuwe
+Surname: Dlangisa
+ Idno: 1234567890
+Gender: Male
+ContractType: Annual
+PersonalTrainerNeeded: Yes
+========================================end====================================================
+===================================Member Details==================================
+Name:Livuwe
+Surname: Dlangisa
+ Idno: 1234567890
+Gender: Male
+ContractType: Annual
+PersonalTrainerNeeded: Yes
+========================================end====================================================
+===================================Member Details==================================
+Name:Livuwe
+Surname: Dlangisa
+ Idno: 1234567890
+Gender: Male
+ContractType: Annual
+PersonalTrainerNeeded: Yes
+========================================end====================================================
+===================================Member Details==================================
+Name:Livuwe
+Surname: Dlangisa
+ Idno: 1234567890
+Gender: Male
+ContractType: Annual
+PersonalTrainerNeeded: Yes
+========================================end====================================================
+===================================Member Details==================================
+Name:Livuwe
+Surname: Dlangisa
+ Idno: 1234567890
+Gender: Male
+ContractType: Annual
+PersonalTrainerNeeded: Yes
+========================================end====================================================
+===================================Member Details==================================
+Name:Livuwe
+Surname: Dlangisa
+ Idno: 1234567890
+Gender: Male
+ContractType: Annual
+PersonalTrainerNeeded: Yes
+========================================end====================================================
+===================================Member Details==================================
+Name:Livuwe
+Surname: Dlangisa
+ Idno: 1234567890
+Gender: Male
+ContractType: Annual
+PersonalTrainerNeeded: Yes
+========================================end====================================================
+===================================Member Details==================================
+Name:Smi
+Surname: Johnson
+ Idno: 1234567890
+Gender: Male
+ContractType: Month-to-month
+PersonalTrainerNeeded: Yes
+========================================end====================================================
+===================================Member Details==================================
+Name:Livuwe
+Surname: 
+ Idno: 
+Gender: Male
+ContractType: Annual
+PersonalTrainerNeeded: No
+========================================end====================================================
+===================================Member Details==================================
+Name:Jack
+Surname: MyJackson
+ Idno: 1234567890
+Gender: Male
+ContractType: Month-to-month
+PersonalTrainerNeeded: No
+========================================end====================================================
